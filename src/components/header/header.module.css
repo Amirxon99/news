@@ -1,0 +1,61 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1220px;
+  margin: 0 auto;
+}
+
+header {
+  padding: 30px 0;
+}
+
+.headerTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 21px;
+  padding: 12px 0;
+  border-top: 1px solid black;
+  border-bottom: 1px solid black;
+}
+
+.weatherBox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  text-align: center;
+}
+
+.logo img {
+  width: 220px;
+  padding: 10px;
+}
+
+header nav ul {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  list-style: none;
+  border-top: 1px solid black;
+  border-bottom: 1px solid black;
+  padding: 20px 0;
+}
+
+header nav ul li a {
+  text-decoration: none;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 18px;
+  line-height: 18px;
+  letter-spacing: -0.6px;
+  vertical-align: middle;
+  text-transform: capitalize;
+  color: black;
+}
